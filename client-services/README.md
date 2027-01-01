@@ -15,10 +15,10 @@ All amounts are in **USD**. These are starting fixed-price project fees for the 
 | Program | Best for | Duration | Starting project fee |
 | --- | --- | ---: | ---: |
 | **01 — Workflow Foundation** | Documenting repeatable processes before delegating | 1 month | **$500** |
-| **02 — Smart Spreadsheet** | SOPs + automated Google Sheets and reporting | 2 months | **$1,100** |
-| **03 — Website & Lead Workflow** | SOPs + landing website + lead tracking | 2 months | **$1,450** |
-| **04 — Custom Operations System** | SOPs + a purpose-built internal web application | 3 months | **$2,500** |
-| **05 — Complete Business Operations Launch** | SOPs + website + automated system + delegation readiness | 4 months | **$3,900** |
+| **02 — Smart Spreadsheet** | SOPs + automated Google Sheets and reporting | 2 months | **$1,500** |
+| **03 — Website & Lead Workflow** | SOPs + landing website + lead tracking | 2 months | **$2,000** |
+| **04 — Custom Operations System** | SOPs + a purpose-built internal web application | 4 months | **$4,000** |
+| **05 — Complete Business Operations Launch** | SOPs + website + automated system + delegation readiness | 6 months | **$6,000** |
 
 Every program includes discovery, workflow planning, documented handover, two consolidated feedback rounds, and a final walkthrough. Choose a program based on what you need to accomplish, rather than paying for tools that do not fit your business.
 
@@ -36,7 +36,7 @@ Every program includes discovery, workflow planning, documented handover, two co
 
 Suitable for inbox management, client onboarding, customer support, administrative tasks, or recurring reporting.
 
-### 02 · Smart Spreadsheet — $1,100 / 2 months
+### 02 · Smart Spreadsheet — $1,500 / 2 months
 
 **Outcome:** A documented workflow backed by an automated, easy-to-maintain Google Workspace solution.
 
@@ -53,7 +53,7 @@ Suitable for inbox management, client onboarding, customer support, administrati
 
 Suitable for attendance, client follow-ups, inventory tracking, team tasks, and payment or appointment records.
 
-### 03 · Website & Lead Workflow — $1,450 / 2 months
+### 03 · Website & Lead Workflow — $2,000 / 2 months
 
 **Outcome:** A professional online presence connected to an organized process for capturing and following up with inquiries.
 
@@ -70,7 +70,7 @@ Suitable for attendance, client follow-ups, inventory tracking, team tasks, and 
 
 Suitable for coaches, agencies, local businesses, consultants, freelancers, and service providers.
 
-### 04 · Custom Operations System — $2,500 / 3 months
+### 04 · Custom Operations System — $4,000 / 4 months
 
 **Outcome:** Move a repeatable process beyond spreadsheets into a web-based tool designed around your team.
 
@@ -83,13 +83,15 @@ Suitable for coaches, agencies, local businesses, consultants, freelancers, and 
 
 **Month 1:** Discovery, requirements, process maps, and wireframes.
 
-**Month 2:** Implement the agreed modules, interface, data model, and rules.
+**Month 2:** Establish the data model and build the first module.
 
-**Month 3:** Test agreed workflows, correct defects, finalize SOPs, deploy and hand over.
+**Month 3:** Implement the remaining module, dashboard, and agreed automation rules.
+
+**Month 4:** Test agreed workflows, correct defects, finalize SOPs, deploy and hand over.
 
 Examples of modules include client records, appointment scheduling, internal task management, attendance, bookings or operational reporting. An MVP is a focused initial system, not an enterprise platform. Security, access, and data requirements are assessed during discovery.
 
-### 05 · Complete Business Operations Launch — $3,900 / 4 months
+### 05 · Complete Business Operations Launch — $6,000 / 6 months
 
 **Outcome:** A coordinated customer-facing website and internal system, supported by documentation and a delegation-ready workflow.
 
@@ -104,11 +106,15 @@ Examples of modules include client records, appointment scheduling, internal tas
 
 **Month 1:** Audit operations and establish requirements, responsibilities, SOPs and success measures.
 
-**Month 2:** Develop the landing page and first internal modules.
+**Month 2:** Design and build the landing website and lead capture workflow.
 
-**Month 3:** Complete the system, integrations and remaining documentation; test end-to-end.
+**Month 3:** Establish the internal application data model and build the first module.
 
-**Month 4:** Pilot, refine, deploy, complete handover and prepare the business for VA onboarding.
+**Month 4:** Develop the remaining modules, dashboard and integrations.
+
+**Month 5:** Pilot and test the end-to-end workflow; complete SOPs and documentation.
+
+**Month 6:** Refine, deploy, complete handover and prepare the business for VA onboarding.
 
 VA labor is optional and billed separately; the program includes delegation preparation, not an ongoing VA salary.
 
